@@ -10,6 +10,7 @@ the control plane and public docs.
 ## Canonical Resources
 
 - Homepage (Markdown): https://killdeer.digital/index.md
+- Private networks (beta, free) guide: https://killdeer.digital/docs/private-networks (Markdown: https://killdeer.digital/docs/private-networks.md)
 - Homepage (HTML): https://killdeer.digital/
 - Browser terminal: https://killdeer.digital/ssh/
 - Agent index: https://killdeer.digital/llms.txt

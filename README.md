@@ -16,6 +16,7 @@ Ongoing design + architecture notes live in [docs/BUILD_LOG.md](docs/BUILD_LOG.m
 - Agent skills under `static/.well-known/agent-skills/`
 - API discovery through `static/.well-known/api-catalog` and `static/openapi.json`
 - A markdown version of the homepage at `static/index.md`
+- The private networks guide at `/docs/private-networks`, rendered from `static/docs/private-networks.md`
 - Agent discovery files at `static/robots.txt` and `static/sitemap.xml`
 - A tiny Go server that serves the page and discovery files
 - A browser terminal at `/ssh/`: our own SSH client in Go compiled to WASM (`webssh/`) plus xterm.js, on a page styled like the homepage (`static/ssh/`)

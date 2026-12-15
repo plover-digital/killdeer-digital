@@ -1,5 +1,10 @@
 # killdeer.digital build log
 
+## 2026-12-15 :: private networks guide
+
+- Serve the private networks guide as HTML at `/docs/private-networks` and as Markdown at `/docs/private-networks.md`.
+- The source of truth is `docs/private-networks.md` in the killdeer repo. Refresh the copy in `static/docs/private-networks.md` when the source changes.
+
 ## 2026-09-11 :: inline expandable documentation
 
 - The Documentation section expands commands, operating systems, and the agent guide inline with native `[+]`/`[-]` disclosures. The top Docs navigation remains a normal section link.
