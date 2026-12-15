@@ -103,6 +103,7 @@ network show backend
 
 ```text
 Network 'backend' created. Run 'network show backend' or 'network attach backend <vm>'.
+Private networking is a free beta. Guide: https://killdeer.digital/docs/private-networks
 ```
 
 `network list` prints one line per network:
