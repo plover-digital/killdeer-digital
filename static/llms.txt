@@ -3,6 +3,7 @@
 
 ## Canonical Resources
 - [Homepage (Markdown)](https://killdeer.digital/index.md): Markdown version of the homepage.
+- [Private networks (beta, free) guide](https://killdeer.digital/docs/private-networks) ([Markdown](https://killdeer.digital/docs/private-networks.md)).
 - [Full Agent Guide](https://killdeer.digital/llms-full.txt): Full plain-text bundle for indexing and retrieval.
 - [Normalized SSH Help](https://killdeer.digital/ssh-help.txt): Public command help with admin-only commands removed.
 - [Sizes and Pricing](https://killdeer.digital/sizes.txt): Public VM size and pricing table.

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Private networks (beta) | killdeer.digital</title>
+  <link rel="canonical" href="https://killdeer.digital/docs/private-networks">
+  <link rel="alternate" type="text/markdown" href="/docs/private-networks.md">
+  <style>
+    @font-face {
+      font-family: "Martian Mono";
+      src: url("/martian-mono-regular.ttf") format("truetype");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    :root {
+      color-scheme: light dark;
+      --paper: #fff;
+      --ink: #202020;
+      --muted: #595959;
+      --line: #b3b3b3;
+      --wash: #f5f5f5;
+      --mono: "Martian Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-size: 1rem; line-height: 1.6; }
+    .page { max-width: 54rem; margin: auto; padding: 2rem 1.5rem 3rem; }
+    a { color: inherit; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 5px; }
+    nav { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; color: var(--muted); }
+    nav, h2, code { font-family: var(--mono); font-size: .875rem; }
+    nav a { display: inline-flex; align-items: center; min-height: 44px; }
+    main { overflow-wrap: anywhere; }
+    h1, h2, h3 { line-height: 1.5; scroll-margin-top: 1rem; }
+    h2 { margin-top: 2rem; border-top: 1px dashed var(--line); padding-top: 1.25rem; font-size: 1rem; }
+    h3 { margin-top: 1.5rem; }
+    h3 code { font-size: inherit; }
+    pre {
+      padding: .75rem;
+      overflow-x: auto;
+      overflow-wrap: normal;
+      background: var(--wash);
+      border-left: 2px solid var(--ink);
+      font-family: var(--mono);
+      font-size: .875rem;
+    }
+    blockquote { margin-inline: 0; padding-inline: .75rem; border-left: 2px solid var(--line); color: var(--muted); }
+    table { display: block; overflow-x: auto; border-collapse: collapse; font-size: .9375rem; }
+    th, td { padding: .6rem; border-bottom: 1px solid var(--line); text-align: left; min-width: 7rem; }
+    thead th { border-color: var(--ink); }
+    tbody tr:nth-child(even) { background: var(--wash); }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #171717; --ink: #ededed; --muted: #b4b4b4; --line: #616161; --wash: #232323; }
+    }
+    @media (max-width: 40rem) {
+      .page { padding: 1.25rem 1rem 2rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <nav aria-label="Guide navigation">
+      <a href="/">killdeer.digital</a>
+      <a href="/docs/private-networks.md">View as Markdown</a>
+    </nav>
+    <main>
+      {{.}}
+    </main>
+  </div>
+</body>
+</html>
